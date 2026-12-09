@@ -27,14 +27,7 @@ function DiscoveryCard({ movie, onAddToList }) {
         </div>
       )}
 
-      <div className="discovery-card__info">
-        <h3 title={title}>{title}</h3>
-        {year && <p>{year}</p>}
-
-        <button type="button" onClick={() => onAddToList(movie)}>
-          + My List
-        </button>
-      </div>
+      
     </div>
   );
 }

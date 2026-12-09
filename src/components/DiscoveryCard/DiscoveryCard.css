@@ -1,17 +1,20 @@
-
 .discovery-card {
-  flex: 0 0 170px;
+  flex: 0 0 200px;
   min-width: 0;
   overflow: hidden;
   border-radius: 8px;
-  background: #181818;
+  background: None;
   color: white;
   transition: transform 0.2s ease;
+  box-sizing: border-box;
+  padding: auto;
+
+
+}
+.discovery-card:hover {
+  transform: scale(1.08);
 }
 
-.discovery-card:hover {
-  transform: scale(1.04);
-}
 
 .discovery-card__poster {
   display: block;
